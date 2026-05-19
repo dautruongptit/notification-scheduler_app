@@ -1,0 +1,38 @@
+name: notification_demo
+description: Demo Flutter app - Spring Boot Push Notification
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.9.0
+  firebase_messaging: ^16.2.2
+
+  # Local notification (hiển thị khi app foreground)
+  flutter_local_notifications: ^19.5.0
+
+  # HTTP client
+  dio: ^5.4.0
+
+  # Lưu FCM token local
+  shared_preferences: ^2.2.0
+
+  # Icon
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
